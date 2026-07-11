@@ -12,7 +12,7 @@ I've been learning to code for the past three years, starting at 01Founders, a b
 
 ## JavaScript
 
-- [thread-site](https://github.com/pjtunstall/thread-site) (2026) A website to download my game [by-a-thread](https://github.com/pjtunstall/by-a-thread) from. (Cloudflare worker.)
+- [thread-site](https://github.com/pjtunstall/thread-site) (2026) A website to download my game [by-a-thread](https://github.com/pjtunstall/by-a-thread) from.
 - [thanatarchia](https://github.com/pjtunstall/thanatarchia) (2025) A turn-based, historical strategy game. (TypeScript, React.)
 - [river-run](https://github.com/pjtunstall/river-run) (2025) A whimsical frontend portfolio, built with web components.
 - [overreact](https://github.com/pjtunstall/overreact)* (2024) A simple frontend framework, made as an exercise to better understand the concepts of virtual DOM, state management, event delegation, and routing.
@@ -24,6 +24,7 @@ I've been learning to code for the past three years, starting at 01Founders, a b
 
 ## Go
 
+- [token-soup](https://github.com/pjtunstall/token-soup) (2026) A web app where a human user can chat with multiple AI personas at once.
 - [penumbra](https://github.com/pjtunstall/penumbra) (2025) A task manager web app, written mostly in Go, using Go's HTML templates, with minimal JavaScript, and the DaisyUI CSS framework for styling.
 - [social-network](https://github.com/pjtunstall/social-network)* (2024) Group project to make a Facebook-style social media site using WebSockets, React, and SQLite. I was responsible for the serverside WebSocket code. Looking back on it now, I note that my contribution is naively structured. It also fails to take full advantage of the duplex connection, having only one goroutine (thread) per connection, rather than a goroutine each to handle incoming and outgoing messages.
 - [stock-exchange-sim](https://github.com/pjtunstall/stock-exchange-sim)* (2024) A playfully named 01Founders optional about task-scheduling heuristics.
