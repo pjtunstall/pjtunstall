@@ -1,4 +1,4 @@
-I've been learning to code for the past three years, starting at 01Founders, a branch of the 01Edu family of coding bootcamps. An asterisk after the title denotes a 01Founders project.
+Self-taught programmer since 2022, having come up through 01Founders (part of the 01Edu/42 School network: peer-led, hands-on, collaborative). Projects marked with an asterisk (*) were built there; everything else is personal work.
 
 ## Rust
 
