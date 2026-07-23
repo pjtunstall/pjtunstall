@@ -1,4 +1,4 @@
-Self-taught programmer since 2022, having come up through 01Founders (part of the 01Edu/42 School network: peer-led, hands-on, collaborative). Projects marked with an asterisk (*) were built there; everything else is personal work.
+Coding since 2022, having come up through 01Founders (part of the 01Edu/42 School network: 3-year, peer-led, hands-on, collaborative course). Projects marked with an asterisk (*) were built there; everything else is personal work.
 
 ## Rust
 
