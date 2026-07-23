@@ -19,14 +19,14 @@ I've been learning to code for the past three years, starting at 01Founders, a b
 - [react-tarot](https://github.com/pjtunstall/react-tarot) (2024) A carousel of AI-generated tarot cards. (React.)
 - [ziggurats](https://github.com/pjtunstall/ziggurats) (2024) An exercise to help me learn about Canvas animations and MVC architecture, which also turned into an exploration of performance.
 - [spotify-scraper](https://github.com/pjtunstall/spotify-scraper) (2024) A program to scrape Spotify premium individual plan price data for all countries.
-- [the-mad-bombers-tea-party](https://github.com/pjtunstall/mad)* (2024) Multiplayer browser game based on the '80s classic Bomberman. I adapted a single-player version by fellow students, adding a Node backend; see credits in game and in the README.
+- [the-mad-bombers-tea-party](https://github.com/pjtunstall/mad)* (2024) Multiplayer browser game based on the '80s classic Bomberman. I added a Node backend and networking to an existing single-player build. see credits in game and in the README.
 - [retro-raiders](https://github.com/pjtunstall/retro-raiders)* (2023) First JavaScript project: a classic arcade game with a story.
 
 ## Go
 
 - [token-soup](https://github.com/pjtunstall/token-soup) (2026) A web app where a human user can chat with multiple AI personas at once.
 - [penumbra](https://github.com/pjtunstall/penumbra) (2025) A task manager web app, written mostly in Go, using Go's HTML templates, with minimal JavaScript, and the DaisyUI CSS framework for styling.
-- [social-network](https://github.com/pjtunstall/social-network)* (2024) Group project to make a Facebook-style social media site using WebSockets, React, and SQLite. I was responsible for the serverside WebSocket code. Looking back on it now, I note that my contribution is naively structured. It also fails to take full advantage of the duplex connection, having only one goroutine (thread) per connection, rather than a goroutine each to handle incoming and outgoing messages.
+- [social-network](https://github.com/pjtunstall/social-network)* (2024) Group project to make a Facebook-style social media site using WebSockets, React, and SQLite. I was responsible for the serverside WebSocket code.
 - [stock-exchange-sim](https://github.com/pjtunstall/stock-exchange-sim)* (2024) A playfully named 01Founders optional about task-scheduling heuristics.
 - [push-swap](https://github.com/pjtunstall/push-swap)* (2023) Sort a list of numbers using two circular stacks with as few instructions as possible.
 - [lem-in](https://github.com/pjtunstall/lem-in)* (2022) Find an optimal way to send ants through a maze. (Graph traversal algorithms, latency, throughput, and maximum flow.)
