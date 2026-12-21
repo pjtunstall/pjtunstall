@@ -3,7 +3,6 @@ Coding since 2022, having begun at 01Founders (part of the 01Edu/42 School netwo
 ## Rust
 
 - [by-a-thread](https://github.com/pjtunstall/by-a-thread)* (2026) A multiplayer first-person shooter with custom physics and netcode; also featuring a matchmaker REST API for concurrent sessions. (Docker Compose, GitHub Actions, Hetzner VPS.)
-  
 - [almondala](https://github.com/pjtunstall/almondala) (2025) An online fractal explorer. (Wasm, TypeScript)
 - [0-shell](https://github.com/pjtunstall/0-shell)* (2025) A simple shell.
 - [a-ray-tracer-darkly](https://github.com/pjtunstall/a-ray-tracer-darkly)* (2025) A ray tracer and exercise in converting C++ to Rust.
@@ -15,7 +14,6 @@ Coding since 2022, having begun at 01Founders (part of the 01Edu/42 School netwo
 
 - [glossamer](https://github.com/pjtunstall/glossamer) (2026) A full-stack web app for language learners. (TypeScript, Next, React, Postgres)
 - [thread-site](https://github.com/pjtunstall/thread-site) (2026) A website to download my game [by-a-thread](https://github.com/pjtunstall/by-a-thread) from.
-  
 - [thanatarchia](https://github.com/pjtunstall/thanatarchia) (2025) A turn-based, historical strategy game. (TypeScript, React)
 - [river-run](https://github.com/pjtunstall/river-run) (2025) A whimsical frontend portfolio, built with web components.
 - [overreact](https://github.com/pjtunstall/overreact)* (2024) A simple frontend framework, made as an exercise to better understand the concepts of virtual DOM, state management, event delegation, and routing.
@@ -27,8 +25,7 @@ Coding since 2022, having begun at 01Founders (part of the 01Edu/42 School netwo
 
 ## Go
 
-- [token-soup](https://github.com/pjtunstall/token-soup) (2026) A full-stack web app to chat with multiple AI personas at once. (TypeScript, Svelte, Postgres)
-  
+- [token-soup](https://github.com/pjtunstall/token-soup) (2026) A full-stack web app to chat with multiple AI personas at once. (TypeScript, Svelte, Postgres)  
 - [penumbra](https://github.com/pjtunstall/penumbra) (2025) A task manager web app, written mostly in Go, using Go's HTML templates, with minimal JavaScript, and the DaisyUI CSS framework for styling.
 - [social-network](https://github.com/pjtunstall/social-network)* (2024) Group project to make a Facebook-style social media site using WebSockets, React, and SQLite. I was responsible for the serverside WebSocket code.
 - [stock-exchange-sim](https://github.com/pjtunstall/stock-exchange-sim)* (2024) A playfully named 01Founders optional about task-scheduling heuristics.
